@@ -1,9 +1,0 @@
-# Gradient Ascent
-
-> We build AI systems that build and improve themselves continuously. Agentic systems, evals, voice, and medical AI, engineered to production.
-
-One accountable senior lead per engagement, drawing on a network of specialist engineers when the problem calls for it. Everyone who touches your system has shipped AI to production before. Amsterdam, the Netherlands. Or write to <info@gradientascent.nl>.
-
-## Pages
-
-- [Gradient Ascent](https://gradientascent.nl/index.md): The whole site as markdown
